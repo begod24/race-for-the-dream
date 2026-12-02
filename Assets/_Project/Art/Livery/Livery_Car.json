@@ -1,0 +1,272 @@
+{
+ "width": 1024,
+ "height": 1024,
+ "slots": [
+  {
+   "id": "number_nose_R",
+   "kind": "number",
+   "rect": [
+    132,
+    236,
+    170,
+    274
+   ],
+   "color": "secondary",
+   "shadow": "",
+   "font": 5,
+   "scale": 4
+  },
+  {
+   "id": "name_side_R",
+   "kind": "sponsor",
+   "rect": [
+    468,
+    216,
+    694,
+    260
+   ],
+   "color": "secondary",
+   "shadow": "accent",
+   "font": 7,
+   "scale": 4
+  },
+  {
+   "id": "tag_side_R",
+   "kind": "tag",
+   "rect": [
+    290,
+    230,
+    358,
+    252
+   ],
+   "color": "secondary",
+   "shadow": "",
+   "font": 7,
+   "scale": 2
+  },
+  {
+   "id": "number_cover_R",
+   "kind": "number",
+   "rect": [
+    558,
+    122,
+    626,
+    176
+   ],
+   "color": "secondary",
+   "shadow": "accent",
+   "font": 7,
+   "scale": 4
+  },
+  {
+   "id": "number_nose_L",
+   "kind": "number",
+   "rect": [
+    856,
+    492,
+    894,
+    530
+   ],
+   "color": "secondary",
+   "shadow": "",
+   "font": 5,
+   "scale": 4
+  },
+  {
+   "id": "name_side_L",
+   "kind": "sponsor",
+   "rect": [
+    330,
+    472,
+    556,
+    516
+   ],
+   "color": "secondary",
+   "shadow": "accent",
+   "font": 7,
+   "scale": 4
+  },
+  {
+   "id": "tag_side_L",
+   "kind": "tag",
+   "rect": [
+    666,
+    486,
+    734,
+    508
+   ],
+   "color": "secondary",
+   "shadow": "",
+   "font": 7,
+   "scale": 2
+  },
+  {
+   "id": "number_cover_L",
+   "kind": "number",
+   "rect": [
+    398,
+    378,
+    466,
+    432
+   ],
+   "color": "secondary",
+   "shadow": "accent",
+   "font": 7,
+   "scale": 4
+  },
+  {
+   "id": "number_top",
+   "kind": "number",
+   "rect": [
+    144,
+    690,
+    174,
+    720
+   ],
+   "color": "secondary",
+   "shadow": "",
+   "font": 7,
+   "scale": 2
+  },
+  {
+   "id": "name_fw_L",
+   "kind": "sponsor",
+   "rect": [
+    0,
+    808,
+    208,
+    884
+   ],
+   "color": "secondary",
+   "shadow": "accent",
+   "font": 7,
+   "scale": 2
+  },
+  {
+   "id": "name_fw_R",
+   "kind": "sponsor",
+   "rect": [
+    304,
+    808,
+    512,
+    884
+   ],
+   "color": "secondary",
+   "shadow": "accent",
+   "font": 7,
+   "scale": 2
+  },
+  {
+   "id": "name_rw",
+   "kind": "sponsor",
+   "rect": [
+    512,
+    806,
+    1024,
+    890
+   ],
+   "color": "secondary",
+   "shadow": "",
+   "font": 7,
+   "scale": 6
+  },
+  {
+   "id": "name_ep_r",
+   "kind": "sponsor",
+   "rect": [
+    192,
+    912,
+    320,
+    936
+   ],
+   "color": "secondary",
+   "shadow": "",
+   "font": 5,
+   "scale": 2
+  },
+  {
+   "id": "number_ep_r",
+   "kind": "number",
+   "rect": [
+    192,
+    944,
+    320,
+    1000
+   ],
+   "color": "secondary",
+   "shadow": "",
+   "font": 7,
+   "scale": 4
+  }
+ ],
+ "stickerSlots": [
+  {
+   "id": "st_nose_R",
+   "rect": [
+    196,
+    248,
+    260,
+    280
+   ]
+  },
+  {
+   "id": "st_cover_R",
+   "rect": [
+    712,
+    200,
+    776,
+    232
+   ]
+  },
+  {
+   "id": "st_pod_R",
+   "rect": [
+    700,
+    264,
+    764,
+    296
+   ]
+  },
+  {
+   "id": "st_nose_L",
+   "rect": [
+    764,
+    504,
+    828,
+    536
+   ]
+  },
+  {
+   "id": "st_cover_L",
+   "rect": [
+    248,
+    456,
+    312,
+    488
+   ]
+  },
+  {
+   "id": "st_pod_L",
+   "rect": [
+    260,
+    520,
+    324,
+    552
+   ]
+  },
+  {
+   "id": "st_endplate_f",
+   "rect": [
+    112,
+    968,
+    176,
+    1000
+   ]
+  }
+ ],
+ "patterns": [
+  "Swoosh",
+  "Line",
+  "Rise"
+ ]
+}

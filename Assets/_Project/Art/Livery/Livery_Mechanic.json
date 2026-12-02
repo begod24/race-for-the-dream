@@ -1,0 +1,36 @@
+{
+ "width": 128,
+ "height": 128,
+ "slots": [
+  {
+   "id": "tag_chest",
+   "kind": "tag",
+   "rect": [
+    2,
+    24,
+    30,
+    38
+   ],
+   "color": "secondary",
+   "shadow": "",
+   "font": 5,
+   "scale": 2
+  },
+  {
+   "id": "number_back",
+   "kind": "number",
+   "rect": [
+    32,
+    20,
+    64,
+    56
+   ],
+   "color": "secondary",
+   "shadow": "",
+   "font": 5,
+   "scale": 4
+  }
+ ],
+ "stickerSlots": [],
+ "patterns": []
+}

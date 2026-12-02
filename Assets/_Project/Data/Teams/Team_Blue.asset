@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db1d16454c8d54dc2a6e36ed1f1f049b, type: 3}
+  m_Name: Team_Blue
+  m_EditorClassIdentifier: PitLaneDreams.Runtime::PitLaneDreams.Livery.TeamLivery
+  livery:
+    teamName: NOVA
+    tag: NVA
+    number: 7
+    primary:
+      serializedVersion: 2
+      rgba: 4284494882
+    secondary:
+      serializedVersion: 2
+      rgba: 4283864752
+    accent:
+      serializedVersion: 2
+      rgba: 4280161298
+    pattern: 1
+    stickers:
+    - slotId: st_cover_R
+      stickerId: volta
+    - slotId: st_cover_L
+      stickerId: volta
+    - slotId: st_pod_R
+      stickerId: star
+    - slotId: st_pod_L
+      stickerId: star

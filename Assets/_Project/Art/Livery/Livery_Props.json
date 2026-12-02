@@ -1,0 +1,22 @@
+{
+ "width": 256,
+ "height": 256,
+ "slots": [
+  {
+   "id": "tag_blanket",
+   "kind": "tag",
+   "rect": [
+    128,
+    38,
+    192,
+    58
+   ],
+   "color": "primary",
+   "shadow": "",
+   "font": 5,
+   "scale": 4
+  }
+ ],
+ "stickerSlots": [],
+ "patterns": []
+}

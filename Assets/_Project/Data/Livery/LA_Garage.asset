@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 183734145071941529b24f8c2dd12042, type: 3}
+  m_Name: LA_Garage
+  m_EditorClassIdentifier: PitLaneDreams.Runtime::PitLaneDreams.Livery.LiveryAtlas
+  patternNames:
+  - Default
+  baseTextures:
+  - {fileID: 2800000, guid: 5e9ad27654a37460490f7730916285d7, type: 3}
+  maskTextures:
+  - {fileID: 2800000, guid: 3f342d8bd4ec44298b119f83a402990f, type: 3}
+  layoutJson: {fileID: 4900000, guid: 0f7a0048e9d6d43c282a30cf5e9834b8, type: 3}
+  stickerSheet: {fileID: 2800000, guid: 5ee0353e5948a4ef3ae390ea2a8ffbba, type: 3}
+  stickerJson: {fileID: 4900000, guid: 734354ee018b240dd9c661b14516c5f1, type: 3}

@@ -1,0 +1,50 @@
+{
+ "width": 512,
+ "height": 512,
+ "slots": [
+  {
+   "id": "name_wall",
+   "kind": "sponsor",
+   "rect": [
+    0,
+    108,
+    256,
+    148
+   ],
+   "color": "secondary",
+   "shadow": "accent",
+   "font": 7,
+   "scale": 4
+  },
+  {
+   "id": "name_banner",
+   "kind": "sponsor",
+   "rect": [
+    256,
+    44,
+    512,
+    104
+   ],
+   "color": "secondary",
+   "shadow": "accent",
+   "font": 7,
+   "scale": 6
+  },
+  {
+   "id": "tag_banner",
+   "kind": "tag",
+   "rect": [
+    256,
+    108,
+    512,
+    148
+   ],
+   "color": "secondary",
+   "shadow": "",
+   "font": 7,
+   "scale": 4
+  }
+ ],
+ "stickerSlots": [],
+ "patterns": []
+}

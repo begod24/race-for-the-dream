@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db1d16454c8d54dc2a6e36ed1f1f049b, type: 3}
+  m_Name: Team_Green
+  m_EditorClassIdentifier: PitLaneDreams.Runtime::PitLaneDreams.Livery.TeamLivery
+  livery:
+    teamName: VERDE
+    tag: VRD
+    number: 12
+    primary:
+      serializedVersion: 2
+      rgba: 4282536470
+    secondary:
+      serializedVersion: 2
+      rgba: 4290431172
+    accent:
+      serializedVersion: 2
+      rgba: 4279901712
+    pattern: 2
+    stickers:
+    - slotId: st_nose_R
+      stickerId: eco
+    - slotId: st_nose_L
+      stickerId: eco
+    - slotId: st_cover_R
+      stickerId: zenith
+    - slotId: st_cover_L
+      stickerId: zenith

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db1d16454c8d54dc2a6e36ed1f1f049b, type: 3}
+  m_Name: Team_Yellow
+  m_EditorClassIdentifier: PitLaneDreams.Runtime::PitLaneDreams.Livery.TeamLivery
+  livery:
+    teamName: BOLT
+    tag: BLT
+    number: 5
+    primary:
+      serializedVersion: 2
+      rgba: 4281766578
+    secondary:
+      serializedVersion: 2
+      rgba: 4280689186
+    accent:
+      serializedVersion: 2
+      rgba: 4280427640
+    pattern: 0
+    stickers:
+    - slotId: st_pod_R
+      stickerId: bolt
+    - slotId: st_pod_L
+      stickerId: bolt
+    - slotId: st_cover_R
+      stickerId: turbo
+    - slotId: st_cover_L
+      stickerId: turbo
+    - slotId: st_endplate_f
+      stickerId: checker

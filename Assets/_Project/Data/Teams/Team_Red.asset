@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db1d16454c8d54dc2a6e36ed1f1f049b, type: 3}
+  m_Name: Team_Red
+  m_EditorClassIdentifier: PitLaneDreams.Runtime::PitLaneDreams.Livery.TeamLivery
+  livery:
+    teamName: DREAM
+    tag: DRM
+    number: 1
+    primary:
+      serializedVersion: 2
+      rgba: 4280820374
+    secondary:
+      serializedVersion: 2
+      rgba: 4291482326
+    accent:
+      serializedVersion: 2
+      rgba: 4280162842
+    pattern: 0
+    stickers:
+    - slotId: st_nose_R
+      stickerId: grip
+    - slotId: st_nose_L
+      stickerId: grip
+    - slotId: st_cover_R
+      stickerId: octane
+    - slotId: st_cover_L
+      stickerId: octane
+    - slotId: st_endplate_f
+      stickerId: pld

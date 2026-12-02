@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f754c818bcf8948be809fd63f7f9c8dc, type: 3}
+  m_Name: LiveryPalette
+  m_EditorClassIdentifier: PitLaneDreams.Runtime::PitLaneDreams.Livery.LiveryPalette
+  presets:
+  - serializedVersion: 2
+    rgba: 4280820374
+  - serializedVersion: 2
+    rgba: 4280426104
+  - serializedVersion: 2
+    rgba: 4280830642
+  - serializedVersion: 2
+    rgba: 4281104580
+  - serializedVersion: 2
+    rgba: 4281766578
+  - serializedVersion: 2
+    rgba: 4283864752
+  - serializedVersion: 2
+    rgba: 4282536470
+  - serializedVersion: 2
+    rgba: 4282804270
+  - serializedVersion: 2
+    rgba: 4284509766
+  - serializedVersion: 2
+    rgba: 4284494882
+  - serializedVersion: 2
+    rgba: 4286600236
+  - serializedVersion: 2
+    rgba: 4288048724
+  - serializedVersion: 2
+    rgba: 4285019210
+  - serializedVersion: 2
+    rgba: 4284499576
+  - serializedVersion: 2
+    rgba: 4291482326
+  - serializedVersion: 2
+    rgba: 4288982192
+  - serializedVersion: 2
+    rgba: 4285952110
+  - serializedVersion: 2
+    rgba: 4282794046
+  - serializedVersion: 2
+    rgba: 4280820772
+  - serializedVersion: 2
+    rgba: 4280162842
+  allowCustomColors: 1
+  maxSaturation: 0.75
+  minValue: 0.1
+  maxValue: 0.88
